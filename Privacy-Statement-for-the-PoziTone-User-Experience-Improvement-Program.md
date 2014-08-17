@@ -1,4 +1,4 @@
-> _Updated_: June 1, 2014
+> _Updated_: August 17, 2014
 
 The developers team of PoziTone — PoziWorld — is committed to helping protect your privacy. This privacy statement explains the data collection and use practices for the PoziTone User Experience Improvement Program (UEIP) reports that will be sent to PoziWorld if you participate in the program. This statement does not apply to other online or offline PoziWorld sites, products, or services.
 
@@ -15,7 +15,8 @@ UEIP reports include information about:
   * the browser you are using:
     * the browser name,
     * the browser version,
-    * the browser's User-Agent string;
+    * the browser's User-Agent string,
+    * the browser display language;
   * the product:
     * the installed version of the product,
     * a previous installed version of the product,
