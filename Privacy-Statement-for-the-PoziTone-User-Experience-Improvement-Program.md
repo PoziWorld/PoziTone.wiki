@@ -1,4 +1,4 @@
-> _Updated_: June 27, 2015
+> _Updated_: June 28, 2015
 
 The developers team of PoziTone — PoziWorld — is committed to helping protect your privacy. This privacy statement explains the data collection and use practices for the PoziTone User Experience Improvement Program (UEIP) reports that will be sent to PoziWorld if you participate in the program. This statement does not apply to other online or offline PoziWorld sites, products, or services.
 
@@ -46,7 +46,14 @@ UEIP reports include information about:
       * what page user is on at the moment;
     * a click on a button to close the message from the developers team:
       * what page user is on at the moment;
-    * what command is called by pressing shortcuts.
+    * what command is called by pressing shortcuts;
+    * an extension page opening:
+      * name of the page,
+      * name of a subpage (a section of the page),
+      * name of a page subsection;
+    * a click on an “Advanced” option in the settings:
+      * new value of the option,
+      * name of a page subsection user is on at the moment.
 
 UEIP generates a distinct_id that is stored on your computer to uniquely identify it. The distinct_id is a randomly generated set of characters; it does not contain any personal information and is not used to identify you. UEIP uses the distinct_id to distinguish how widespread the feedback we receive is and how to prioritize it. For example, the distinct_id allows us to distinguish between one user experiencing a problem one hundred times and other users experiencing the same problem once. The distinct_id is stored on your computer and sent with every UEIP report.
 
