@@ -1,4 +1,4 @@
-> _Updated_: June 28, 2015
+> _Updated_: January 10, 2016
 
 The developers team of PoziTone — PoziWorld — is committed to helping protect your privacy. This privacy statement explains the data collection and use practices for the PoziTone User Experience Improvement Program (UEIP) reports that will be sent to PoziWorld if you participate in the program. This statement does not apply to other online or offline PoziWorld sites, products, or services.
 
@@ -25,7 +25,7 @@ UEIP reports include information about:
 
 * **Location** — city, region, country.
 
-* **Performance and reliability** — how many problems you experience with the product.
+* **Performance and reliability** — how many problems you experience with the product and the nature of those problems.
 
 * **Product use**:
   * how frequently you launch the product,
@@ -48,12 +48,30 @@ UEIP reports include information about:
       * what page user is on at the moment;
     * what command is called by pressing shortcuts;
     * an extension page opening:
-      * name of the page,
-      * name of a subpage (a section of the page),
-      * name of a page subsection;
+      * a name of the page,
+      * a name of a subpage (a section of the page),
+      * a name of a page subsection;
     * a click on an “Advanced” option in the settings:
-      * new value of the option,
-      * name of a page subsection user is on at the moment.
+      * a new value of the option,
+      * a name of a page subsection user is on at the moment;
+    * a click on an external link in Options:
+      * an ID of the link,
+      * depending on the link, one of the following:
+        * a rating given to the extension,
+        * a module ID and its host,
+        * a project name and its abbreviation,
+        * a social network name,
+        * an incentive platform name,
+        * a feedback category;
+    * a modules list page opening:
+      * permitted modules IDs,
+      * a total number of the permitted modules;
+    * modules enabling/disabling:
+      * IDs of the modules that are being toggled,
+      * whether this action leads to “tabs” permission removing,
+      * whether the appropriate host permissions are granted/removed,
+      * whether there was a runtime error,
+      * whether the choice is saved successfully.
 
 UEIP generates a distinct_id that is stored on your computer to uniquely identify it. The distinct_id is a randomly generated set of characters; it does not contain any personal information and is not used to identify you. UEIP uses the distinct_id to distinguish how widespread the feedback we receive is and how to prioritize it. For example, the distinct_id allows us to distinguish between one user experiencing a problem one hundred times and other users experiencing the same problem once. The distinct_id is stored on your computer and sent with every UEIP report.
 
