@@ -1,4 +1,4 @@
-> _Updated_: January 10, 2016
+> _Updated_: July 4, 2016
 
 The developers team of PoziTone — PoziWorld — is committed to helping protect your privacy. This privacy statement explains the data collection and use practices for the PoziTone User Experience Improvement Program (UEIP) reports that will be sent to PoziWorld if you participate in the program. This statement does not apply to other online or offline PoziWorld sites, products, or services.
 
@@ -30,7 +30,7 @@ UEIP reports include information about:
 * **Product use**:
   * how frequently you launch the product,
   * the features that you use the most often:
-    * a notification appearance:
+    * a media player event (playback status change, sound volume change, track switching):
       * a module (a site or a player name) the notification was shown for;
       * a station name (if available);
       * whether a composition being played can be added to a list for later playback;
@@ -71,7 +71,15 @@ UEIP reports include information about:
       * whether this action leads to “tabs” permission removing,
       * whether the appropriate host permissions are granted/removed,
       * whether there was a runtime error,
-      * whether the choice is saved successfully.
+      * whether the choice is saved successfully;
+    * a module files injection into a page:
+      * an ID of the module;
+    * a page, supported by one of not enabled modules, opening:
+      * an ID of the module,
+      * whether a page title equals to a page URL;
+    * an unsuccessful module settings page opening:
+      * an ID of the module,
+      * a reason behind the failure.
 
 UEIP generates a distinct_id that is stored on your computer to uniquely identify it. The distinct_id is a randomly generated set of characters; it does not contain any personal information and is not used to identify you. UEIP uses the distinct_id to distinguish how widespread the feedback we receive is and how to prioritize it. For example, the distinct_id allows us to distinguish between one user experiencing a problem one hundred times and other users experiencing the same problem once. The distinct_id is stored on your computer and sent with every UEIP report.
 
